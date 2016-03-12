@@ -1,4 +1,3 @@
-# To-do List
 ## Database Stuff
 * Finish fixing how to add a new record to table
 
